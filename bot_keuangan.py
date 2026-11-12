@@ -1,4 +1,6 @@
+import os
 import sqlite3
+from flask import Flask
 import telebot
 
 # Ganti dengan Token Bot Telegram Anda
