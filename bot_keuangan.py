@@ -23,6 +23,7 @@ def init_db():
       'DANA DARURAT': 0.0,
       'INVESTASI': 0.0,
       'MODAL USAHA': 0.0,
+      'GOLD': 0.0,
   }
   for kat, val in default_categories.items():
     cursor.execute(
@@ -76,6 +77,7 @@ def send_welcome(message):
       '• `darurat` (Dana Darurat)\n'
       '• `investasi` (Investasi)\n'
       '• `modal` (Modal Usaha)\n\n'
+      '• `gold` (Gold)\n\n'
       '📊 *Cek Saldo Keseluruhan:*\n'
       '👉 `/total`'
   )
@@ -103,6 +105,7 @@ def setor_dana(message):
         'darurat': 'DANA DARURAT',
         'investasi': 'INVESTASI',
         'modal': 'MODAL USAHA',
+        'gold': 'GOLD',
     }
 
     if kat_input not in mapping:
