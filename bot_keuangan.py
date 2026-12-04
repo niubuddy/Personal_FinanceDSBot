@@ -76,7 +76,7 @@ def send_welcome(message):
       'Kategori yang tersedia:\n'
       '• `darurat` (Dana Darurat)\n'
       '• `investasi` (Investasi)\n'
-      '• `modal` (Modal Usaha)\n\n'
+      '• `modal` (Modal Usaha)\n'
       '• `gold` (Gold)\n\n'
       '📊 *Cek Saldo Keseluruhan:*\n'
       '👉 `/total`'
